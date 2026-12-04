@@ -18,4 +18,5 @@ Route.lua
 Nodes.lua
 NodesData.lua
 Flight.lua
+Skills.lua
 Minimap.lua

@@ -200,6 +200,20 @@ function ns.InitRoute()
   end)
   frame.minBtn = minBtn
 
+  -- Knopf zur Fertigkeiten-Übersicht (Schwert-Symbol)
+  local skBtn = CreateFrame("Button", nil, frame)
+  skBtn:SetSize(14, 14)
+  skBtn:SetPoint("RIGHT", minBtn, "LEFT", -4, 0)
+  skBtn:SetNormalTexture("Interface\\Icons\\INV_Sword_04")
+  skBtn:SetHighlightTexture("Interface\\Buttons\\ButtonHilight-Square", "ADD")
+  skBtn:SetScript("OnClick", function() if ns.ToggleSkills then ns.ToggleSkills() end end)
+  skBtn:SetScript("OnEnter", function(self)
+    GameTooltip:SetOwner(self, "ANCHOR_TOP")
+    GameTooltip:AddLine(L.SK_BUTTON, 1, 0.82, 0)
+    GameTooltip:Show()
+  end)
+  skBtn:SetScript("OnLeave", function() GameTooltip:Hide() end)
+
   local p = ns.db.routePoint
   if p then frame:SetPoint(p[1], UIParent, p[2], p[3], p[4]) else ns.ResetRoutePosition() end
 

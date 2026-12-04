@@ -21,12 +21,16 @@
 - **Flight times** – hover a destination on the flight map to see how long the flight takes.
   A movable timer counts down while you fly. Every flight is measured and shared with your guild;
   routes nobody has flown yet show an estimate.
+- **Skills overview** – every weapon your class can use with its current skill, the maximum for your
+  level and the progress since login. Weapons you haven't learned yet show which weapon master in
+  which capital teaches them. Below: defense, professions, first aid, cooking and all other skills.
 
 ## Commands
 
 | Command | Function |
 |---|---|
 | `/fg` | Show/hide the route window |
+| `/fg skills` | Skills overview on/off (also: sword button in the route window, Shift-click on the minimap button) |
 | `/fg map` | Map overlay on/off |
 | `/fg minimap` | Minimap button on/off |
 | `/fg zones` | List zone IDs (helps with bug reports) |
@@ -51,8 +55,9 @@ Found something wrong? Open an issue or tell me on stream.
 - **Material-Suche:** Kraut, Erz, Stoff oder Leder auswählen – alle passenden Gebiete leuchten gold.
 - **Fundorte:** Jedes gesammelte Kraut, Erz und jeder Fischschwarm wird gespeichert und mit der Gilde geteilt.
 - **Flugzeiten:** Auf der Flugkarte steht beim Ziel die Flugdauer, während des Flugs läuft ein verschiebbarer Timer. Jeder Flug wird gemessen und mit der Gilde geteilt.
+- **Fertigkeiten-Übersicht:** Alle Waffen deiner Klasse mit aktuellem Wert, Maximum für dein Level und Fortschritt seit dem Einloggen. Bei noch nicht gelernten Waffen steht, welcher Waffenmeister in welcher Hauptstadt sie beibringt. Darunter Verteidigung, Berufe und alle weiteren Fertigkeiten.
 
-Befehle: `/fg`, `/fg map`, `/fg minimap`, `/fg zones`, `/fg reset` – oder einfach der Knopf an der Minimap.
+Befehle: `/fg`, `/fg skills`, `/fg map`, `/fg minimap`, `/fg zones`, `/fg reset` – oder einfach der Knopf an der Minimap.
 
 ## License
 

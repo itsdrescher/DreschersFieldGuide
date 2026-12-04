@@ -54,6 +54,25 @@ local L = {
   MM_RIGHT     = "Right-click: map overlay on/off",
   MM_DRAG      = "Drag: move button",
   HELP_MINIMAP = "|cffffffff/fg minimap|r – show/hide the minimap button",
+  HELP_SKILLS  = "|cffffffff/fg skills|r – weapon skills & other skills overview",
+  MM_SHIFT     = "Shift-click: skills overview on/off",
+  SK_TITLE     = "Skills",
+  SK_MAXED     = "maxed",
+  SK_WEAPONS   = "Weapon skills",
+  SK_OTHER     = "Other skills",
+  SK_VALUE     = "Skill %d / %d",
+  SK_BONUS     = "Bonus from gear/talents: %+d",
+  SK_GAIN      = "+%d since login",
+  SK_TO_CAP    = "%d points to the maximum for your level",
+  SK_TIP       = "Equip this weapon and fight enemies around your level – every hit can raise the skill.",
+  SK_CAPPED    = "Maxed for your level – it rises again when you level up.",
+  SK_NOT_LEARNED = "not learned",
+  SK_TRAINER_SHORT = "learn in %s",
+  SK_LEARN_AT  = "Not learned yet – weapon master:",
+  SK_NO_TRAINER = "Not learned yet – no weapon master of your faction teaches this.",
+  SK_WAND      = "Wands are known from the start – just equip one.",
+  SK_POLEARM   = "Polearms can only be learned from level 20.",
+  SK_BUTTON    = "Skills overview",
 }
 
 if GetLocale() == "deDE" then
@@ -107,6 +126,25 @@ if GetLocale() == "deDE" then
   L.MM_RIGHT    = "Rechtsklick: Karten-Anzeige an/aus"
   L.MM_DRAG     = "Ziehen: Knopf verschieben"
   L.HELP_MINIMAP = "|cffffffff/fg minimap|r – Minimap-Knopf ein/aus"
+  L.HELP_SKILLS  = "|cffffffff/fg skills|r – Übersicht Waffen- und weitere Fertigkeiten"
+  L.MM_SHIFT     = "Shift-Klick: Fertigkeiten-Übersicht an/aus"
+  L.SK_TITLE     = "Fertigkeiten"
+  L.SK_MAXED     = "auf Maximum"
+  L.SK_WEAPONS   = "Waffenfertigkeiten"
+  L.SK_OTHER     = "Weitere Fertigkeiten"
+  L.SK_VALUE     = "Fertigkeit %d / %d"
+  L.SK_BONUS     = "Bonus durch Ausrüstung/Talente: %+d"
+  L.SK_GAIN      = "+%d seit dem Einloggen"
+  L.SK_TO_CAP    = "Noch %d Punkte bis zum Maximum für dein Level"
+  L.SK_TIP       = "Waffe anlegen und gegen Gegner auf deinem Level kämpfen – jeder Treffer kann die Fertigkeit steigern."
+  L.SK_CAPPED    = "Maximum für dein Level erreicht – steigt mit dem nächsten Level wieder."
+  L.SK_NOT_LEARNED = "nicht gelernt"
+  L.SK_TRAINER_SHORT = "lernbar in %s"
+  L.SK_LEARN_AT  = "Noch nicht gelernt – Waffenmeister:"
+  L.SK_NO_TRAINER = "Noch nicht gelernt – kein Waffenmeister deiner Fraktion bringt das bei."
+  L.SK_WAND      = "Zauberstäbe kann deine Klasse von Anfang an – einfach anlegen."
+  L.SK_POLEARM   = "Stangenwaffen gibt es erst ab Level 20."
+  L.SK_BUTTON    = "Fertigkeiten-Übersicht"
 end
 
 ns.L = L

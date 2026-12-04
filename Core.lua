@@ -205,6 +205,7 @@ f:SetScript("OnEvent", function(_, event, arg)
     if ns.InitRoute then ns.InitRoute() end
     if ns.InitNodes then ns.InitNodes() end
     if ns.InitFlight then ns.InitFlight() end
+    if ns.InitSkills then ns.InitSkills() end
     if ns.InitMinimap then ns.InitMinimap() end
     local v = (C_AddOns and C_AddOns.GetAddOnMetadata or GetAddOnMetadata)(ADDON, "Version") or ""
     if v:find("@", 1, true) then v = "dev" end
@@ -243,6 +244,8 @@ SlashCmdList.DRESCHERSFIELDGUIDE = function(input)
     ns.Print(L.ZONES_SAVED:format(n))
   elseif cmd == "debug" then
     if ns.OverlayDebug then ns.OverlayDebug() end
+  elseif cmd == "skills" or cmd == "waffen" or cmd == "fertigkeiten" or cmd == "weapons" then
+    if ns.ToggleSkills then ns.ToggleSkills() end
   elseif cmd == "minimap" then
     if ns.ToggleMinimapButton then ns.ToggleMinimapButton() end
   elseif cmd == "reset" then
@@ -250,8 +253,9 @@ SlashCmdList.DRESCHERSFIELDGUIDE = function(input)
     if ns.ResetRoutePosition then ns.ResetRoutePosition() end
     if ns.ResetInfoPosition then ns.ResetInfoPosition() end
     if ns.ResetFlightBar then ns.ResetFlightBar() end
+    if ns.ResetSkillsPosition then ns.ResetSkillsPosition() end
   else
     ns.Print(L.TITLE)
-    for _, line in ipairs({ L.HELP_ROUTE, L.HELP_MAP, L.HELP_MINIMAP, L.HELP_ZONES, L.HELP_RESET }) do print("  " .. line) end
+    for _, line in ipairs({ L.HELP_ROUTE, L.HELP_SKILLS, L.HELP_MAP, L.HELP_MINIMAP, L.HELP_ZONES, L.HELP_RESET }) do print("  " .. line) end
   end
 end

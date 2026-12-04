@@ -55,7 +55,9 @@ function ns.InitMinimap()
   border:SetPoint("TOPLEFT")
 
   button:SetScript("OnClick", function(_, mouse)
-    if mouse == "RightButton" then
+    if mouse == "LeftButton" and IsShiftKeyDown() then
+      if ns.ToggleSkills then ns.ToggleSkills() end
+    elseif mouse == "RightButton" then
       ns.db.mode = (ns.db.mode == "off") and "level" or "off"
       ns.Print(ns.db.mode == "off" and L.MODE_OFF or L.MODE_LEVEL)
       if ns.RefreshOverlay then ns.RefreshOverlay() end
@@ -70,6 +72,7 @@ function ns.InitMinimap()
     GameTooltip:AddLine(L.TITLE, 0.88, 0.69, 0.25)
     GameTooltip:AddLine(L.MM_LEFT, 1, 1, 1)
     GameTooltip:AddLine(L.MM_RIGHT, 1, 1, 1)
+    GameTooltip:AddLine(L.MM_SHIFT, 1, 1, 1)
     GameTooltip:AddLine(L.MM_DRAG, 0.6, 0.6, 0.6)
     GameTooltip:Show()
   end)
@@ -87,7 +90,9 @@ end
 
 -- Addon-Sammelmenü neuerer Clients (falls vorhanden)
 function DreschersFieldGuide_OnCompartmentClick(_, mouse)
-  if mouse == "RightButton" then
+  if mouse == "LeftButton" and IsShiftKeyDown() and ns.ToggleSkills then
+    ns.ToggleSkills()
+  elseif mouse == "RightButton" then
     ns.db.mode = (ns.db.mode == "off") and "level" or "off"
     if ns.RefreshOverlay then ns.RefreshOverlay() end
   elseif ns.ToggleRoute then
