@@ -311,7 +311,8 @@ function ns.RefreshSkills()
       r.name:SetTextColor(0.6, 0.6, 0.6)
       local ts = d.key and Trainer(d.key) or {}
       local txt
-      if d.key == "wand" then txt = L.SK_NOT_LEARNED
+      if d.known then txt = L.SK_LEARNED                   -- gelernt, aber Wert nicht lesbar
+      elseif d.key == "wand" then txt = L.SK_NOT_LEARNED
       elseif #ts > 0 then txt = L.SK_TRAINER_SHORT:format(CityName(ts[1]))
       else txt = L.SK_NOT_LEARNED end
       r.info:SetText(txt)

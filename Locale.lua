@@ -67,6 +67,7 @@ local L = {
   SK_TIP       = "Equip this weapon and fight enemies around your level – every hit can raise the skill.",
   SK_CAPPED    = "Maxed for your level – it rises again when you level up.",
   SK_NOT_LEARNED = "not learned",
+  SK_LEARNED   = "learned",
   SK_TRAINER_SHORT = "learn in %s",
   SK_LEARN_AT  = "Not learned yet – weapon master:",
   SK_NO_TRAINER = "Not learned yet – no weapon master of your faction teaches this.",
@@ -139,6 +140,7 @@ if GetLocale() == "deDE" then
   L.SK_TIP       = "Waffe anlegen und gegen Gegner auf deinem Level kämpfen – jeder Treffer kann die Fertigkeit steigern."
   L.SK_CAPPED    = "Maximum für dein Level erreicht – steigt mit dem nächsten Level wieder."
   L.SK_NOT_LEARNED = "nicht gelernt"
+  L.SK_LEARNED   = "gelernt"
   L.SK_TRAINER_SHORT = "lernbar in %s"
   L.SK_LEARN_AT  = "Noch nicht gelernt – Waffenmeister:"
   L.SK_NO_TRAINER = "Noch nicht gelernt – kein Waffenmeister deiner Fraktion bringt das bei."
