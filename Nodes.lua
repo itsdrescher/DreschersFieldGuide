@@ -232,7 +232,15 @@ local function CreatePin(canvas)
   return pin
 end
 
+-- Fundort-Symbole auf der Karte sind abgeschaltet (sahen zu unruhig aus).
+-- Gesammelt und mit der Gilde geteilt wird weiterhin – für eine spätere, schönere Anzeige.
+local SHOW_PINS = false
+
 function ns.RefreshNodes()
+  if not SHOW_PINS then
+    for i = 1, #pins do pins[i]:Hide() end
+    return
+  end
   local map = WorldMapFrame
   if not map or not map:IsShown() or not map.GetCanvas then return end
   local canvas, shownID = map:GetCanvas(), map:GetMapID()
